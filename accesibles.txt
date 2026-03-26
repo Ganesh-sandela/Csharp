@@ -1,0 +1,6 @@
+public--public can be accesible in any where.
+private-private can be acacesible only in same class.
+protected-it can be accesible only in same class and child class.
+internal-it can be accesible in that same project out of project is not accesible
+protected internal--it can be it can be accesible all same project and also another project by inheritance accesible 
+    not accesible in another project by creating instance.
